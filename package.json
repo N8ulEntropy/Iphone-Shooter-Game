@@ -1,0 +1,20 @@
+{
+  "name": "iphone-shooter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @iphone-shooter/server --filter @iphone-shooter/game --filter @iphone-shooter/controller dev",
+    "dev:server": "pnpm --filter @iphone-shooter/server dev",
+    "dev:game": "pnpm --filter @iphone-shooter/game dev",
+    "dev:controller": "pnpm --filter @iphone-shooter/controller dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "playwright-core": "^1.61.1",
+    "typescript": "^5.7.2"
+  }
+}
